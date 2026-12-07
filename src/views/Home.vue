@@ -316,8 +316,8 @@ const initThree = () => {
 
     // Organic multi-wave particle motion
     for (let i = 0; i < particleCount; i++) {
-      const bx = baseCoords[i * 2]
-      const bz = baseCoords[i * 2 + 1]
+      const bx = baseCoords[i * 2]!
+      const bz = baseCoords[i * 2 + 1]!
 
       const ripple1 = Math.sin(bx * 0.38 + t * 0.9) * Math.cos(bz * 0.42 + t * 0.65) * 0.95
       const ripple2 = Math.sin((bx + bz) * 0.25 - t * 0.55) * 0.45
@@ -332,7 +332,7 @@ const initThree = () => {
 
     // Update flowing 3D contour ribbons
     for (let r = 0; r < ribbonCount; r++) {
-      const rGeo = ribbonGeos[r]
+      const rGeo = ribbonGeos[r]!
       const rAttr = rGeo.attributes.position as THREE.BufferAttribute
       const zBase = -2.6 + r * 1.15
       const phaseOffset = r * 0.85
@@ -352,9 +352,9 @@ const initThree = () => {
 
     // Drift ambient motes
     for (let i = 0; i < moteCount; i++) {
-      const phase = moteSeeds[i * 3]
-      const speed = moteSeeds[i * 3 + 1]
-      const amp = moteSeeds[i * 3 + 2]
+      const phase = moteSeeds[i * 3]!
+      const speed = moteSeeds[i * 3 + 1]!
+      const amp = moteSeeds[i * 3 + 2]!
 
       const mx = moteAttr.getX(i) + Math.cos(t * speed + phase) * 0.004 * amp
       const my = moteAttr.getY(i) + Math.sin(t * speed * 0.8 + phase) * 0.004 * amp

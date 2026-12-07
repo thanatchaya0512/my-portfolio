@@ -79,10 +79,6 @@
             >
               เพิ่มเพื่อน LINE
             </a>
-            <div v-if="false" class="mt-3 p-3 bg-white rounded-xl">
-              <img :src="lineQrImg" alt="LINE QR Code" class="w-28 h-28 mx-auto object-contain" />
-              <p class="text-slate-600 text-xs mt-1.5">สแกน QR Code</p>
-            </div>
           </div>
         </div>
 
