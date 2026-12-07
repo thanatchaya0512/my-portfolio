@@ -30,74 +30,36 @@
              [mask-image:radial-gradient(ellipse_78%_60%_at_50%_50%,#000_55%,transparent_105%)]"
     />
 
-    <!-- Center Vignette for High Readability -->
+    <!-- Keep the text readable while leaving the particle field visible on the right -->
     <div
-      class="absolute inset-0 pointer-events-none bg-[radial-gradient(circle_at_center,transparent_26%,#0e1015_92%)]"
+      class="absolute inset-0 pointer-events-none bg-[linear-gradient(90deg,rgba(14,16,21,0.92)_0%,rgba(14,16,21,0.76)_38%,rgba(14,16,21,0.18)_100%)]"
     />
 
     <!-- Main Content -->
     <div class="relative z-10 container mx-auto px-6 py-20">
-      <div class="max-w-5xl mx-auto text-center">
-
-        <!-- Role Tag -->
-        <p
-          class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full border border-cyan-400/25 bg-cyan-400/[0.07] text-cyan-300 font-mono text-xs sm:text-sm tracking-[0.18em] uppercase mb-6 opacity-0 animate-fade-in"
-          style="animation-delay: 0.1s; animation-fill-mode: forwards;"
-        >
-          <span class="h-1.5 w-1.5 rounded-full bg-cyan-400" />
-          {{ roleDisplay }}
-        </p>
-
-        <!-- Clean Primary Name -->
+      <div class="max-w-6xl mx-auto">
         <h1
-          class="text-5xl sm:text-7xl md:text-8xl font-extrabold tracking-tight leading-[1.03] select-none opacity-0 animate-fade-in"
-          style="animation-delay: 0.22s; animation-fill-mode: forwards;"
+          class="max-w-5xl text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-extrabold tracking-tight leading-[0.98] opacity-0 animate-fade-in"
+          style="animation-delay: 0.12s; animation-fill-mode: forwards;"
         >
-          <span class="block bg-gradient-to-b from-white via-white to-slate-300 bg-clip-text text-transparent">
-            Thanatchaya
+          <span class="block">Hi,</span>
+          <span class="block mt-2">
+            I'm <span class="text-cyan-300">Thanatchaya</span>,
           </span>
-          <span class="block mt-1 sm:mt-2 text-3xl sm:text-5xl md:text-6xl font-bold text-slate-300 tracking-wide">
-            Bilainga
+          <span class="block mt-4 text-2xl sm:text-4xl md:text-5xl lg:text-6xl font-semibold tracking-normal text-slate-300">
+            Full Stack Developer
           </span>
         </h1>
 
-        <!-- Thai Name -->
-        <h2
-          class="text-xl sm:text-2xl text-slate-300/90 mt-4 font-medium opacity-0 animate-fade-in"
-          style="animation-delay: 0.36s; animation-fill-mode: forwards;"
-        >
-          ธนัชญา บิลายง๊ะ
-        </h2>
-
-        <!-- Divider -->
         <div
-          class="mx-auto mt-6 h-px w-28 bg-gradient-to-r from-transparent via-cyan-400/80 to-transparent opacity-0 animate-fade-in"
-          style="animation-delay: 0.48s; animation-fill-mode: forwards;"
-        />
-
-        <!-- CTA Buttons -->
-        <div
-          class="mt-10 sm:mt-12 flex flex-col sm:flex-row gap-4 justify-center items-center opacity-0 animate-fade-in"
-          style="animation-delay: 0.72s; animation-fill-mode: forwards;"
+          class="mt-7 flex items-center gap-4 opacity-0 animate-fade-in"
+          style="animation-delay: 0.35s; animation-fill-mode: forwards;"
         >
-          <a
-            href="#work"
-            @click.prevent="scrollToSection('work')"
-            class="group px-8 py-3.5 rounded-xl bg-gradient-to-r from-cyan-400 to-sky-500 text-[#0e1015] font-semibold text-sm sm:text-base transition-all duration-300 hover:scale-[1.03] hover:shadow-lg hover:shadow-cyan-500/25"
-          >
-            View Projects
-            <span class="inline-block ml-1.5 transition-transform duration-300 group-hover:translate-x-1">→</span>
-          </a>
-
-          <a
-            href="#contact"
-            @click.prevent="scrollToSection('contact')"
-            class="px-8 py-3.5 rounded-xl border border-slate-700/80 bg-[#151821]/80 backdrop-blur-sm text-slate-200 font-medium text-sm sm:text-base hover:text-white hover:border-cyan-400/60 hover:bg-[#1c202c] transition-all duration-300"
-          >
-            Get In Touch
-          </a>
+          <span class="h-px w-10 bg-cyan-400" />
+          <p class="text-base sm:text-lg text-slate-400 tracking-wide">
+            ธนัชญา บิลายง๊ะ
+          </p>
         </div>
-
       </div>
     </div>
 
@@ -118,8 +80,6 @@
 <script setup lang="ts">
 import { ref, onMounted, onBeforeUnmount } from 'vue'
 import * as THREE from 'three'
-
-const roleDisplay = 'Full Stack Developer'
 
 const sectionRef = ref<HTMLElement | null>(null)
 const canvasRef = ref<HTMLCanvasElement | null>(null)
