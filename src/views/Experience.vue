@@ -28,132 +28,132 @@
         <!-- Timeline Items -->
         <div class="space-y-12 md:space-y-28">
 
-          <!-- Job 1 -->
+          <!-- Job 1: Caterpillar (Thailand) Ltd. (Current) -->
           <div class="relative grid md:grid-cols-2 gap-6 md:gap-12 items-start">
             <div class="md:text-left">
-              <span class="text-cyan-400 font-mono font-medium text-sm md:text-base">6 พฤษภาคม 2568 — ปัจจุบัน</span>
-              <h3 class="text-xl md:text-2xl font-bold text-white mt-2">Automation Engineer (Programmer)</h3>
-              <p class="text-slate-400 text-base md:text-lg">บริษัท พรีเมียร์ซิสเต็มเอ็นจิเนียริ่ง จำกัด</p>
+              <span class="text-cyan-400 font-mono font-medium text-sm md:text-base">เมษายน 2569 — ปัจจุบัน</span>
+              <h3 class="text-xl md:text-2xl font-bold text-white mt-2">Full Stack Developer</h3>
+              <p class="text-slate-400 text-base md:text-lg">Caterpillar (Thailand) Ltd. (Underground Mining)</p>
             </div>
             <div
-              class="bg-slate-800/30 p-6 md:p-8 rounded-2xl border border-white/5 hover:border-cyan-400/30 transition-all group shadow-lg hover:shadow-cyan-500/30">
+              class="bg-slate-800/30 p-6 md:p-8 rounded-2xl border border-white/5 hover:border-cyan-400/30 transition-all group shadow-lg hover:shadow-cyan-500/20">
               <ul class="space-y-3 md:space-y-4 text-slate-300 text-sm md:text-base">
                 <li class="flex gap-2 items-start">
                   <span class="text-cyan-400 mt-1">▸</span>
-                  <span>ออกแบบและพัฒนา เว็บแดชบอร์ด แสดงข้อมูลเรียลไทม์จากระบบหลังบ้าน รองรับการพัฒนาต่อโดยทีม</span>
+                  <span>ย้ายระบบเดิมจาก MS Access สู่เว็บแพลตฟอร์มสมัยใหม่ พร้อมออกแบบเวิร์กโฟลว์และ UX/UI ใหม่ให้ใช้งานสะดวกขึ้น</span>
                 </li>
                 <li class="flex gap-2 items-start">
                   <span class="text-cyan-400 mt-1">▸</span>
-                  <span>เขียนโค้ดเพื่อจัดการข้อมูลหลังบ้านและส่งต่อให้หน้าเว็บแสดงผลอย่างมีประสิทธิภาพ</span>
+                  <span>ออกแบบสถาปัตยกรรมระบบแบบครบวงจรทั้ง Frontend, Backend, ฐานข้อมูล และ CI/CD (GitLab/Docker) เพื่อการดูแลรักษาระยะยาว พร้อมกำหนดมาตรฐานโค้ดและเลือก Tech Stack ที่เหมาะสม</span>
                 </li>
                 <li class="flex gap-2 items-start">
                   <span class="text-cyan-400 mt-1">▸</span>
-                  <span>ใช้ Axios และ Socket.io ในการสื่อสารข้อมูลระหว่าง Frontend และ Backend</span>
+                  <span>ปรับปรุงโครงสร้างฐานข้อมูลเพื่อประสิทธิภาพที่ดีขึ้น และพัฒนาระบบยืนยันตัวตนด้วย JWT ร่วมกับ HttpOnly cookies</span>
                 </li>
                 <li class="flex gap-2 items-start">
                   <span class="text-cyan-400 mt-1">▸</span>
-                  <span>พัฒนาระบบ Forward Notification สำหรับเก็บ Log และให้แอดมินเพิ่ม/ลบ/แก้ไขรายการได้ พร้อมระบบ JWT
-                    และ Token เชื่อมต่อฐานข้อมูล SQL, Docker, และ Git สำหรับการ Deploy และแก้ไขปัญหาในการ Deploy
-                    ร่วมกับทีมพัฒนา</span>
-                </li>
-                <li class="flex gap-2 items-start">
-                  <span class="text-cyan-400 mt-1">▸</span>
-                  <span>ตั้งค่าและพัฒนา ระบบตรวจจับการเคลื่อนไหวของผลิตภัณฑ์ ด้วยกล้อง โดยใช้ Python
-                    เพื่อส่งต่อข้อมูลให้ทีมพัฒนาต่อ</span>
-                </li>
-                <li class="flex gap-2 items-start">
-                  <span class="text-cyan-400 mt-1">▸</span>
-                  <span>ออกแบบ โครงสร้างเว็บและ UI ผ่าน Figma ร่วมกับทีม</span>
+                  <span>ปรับขั้นตอนการทำงานหน้างานให้กระชับขึ้น และสร้าง Data Visualization ที่ช่วยให้ติดตามข้อมูลรายวันได้ง่ายขึ้น</span>
                 </li>
               </ul>
               <div class="mt-6 md:mt-8 flex flex-wrap gap-2">
                 <span
-                  v-for="t in ['TS', 'JS', 'Python', 'HTML', 'CSS', 'Bootstrap', 'Vue', 'NodeJs', 'SQL', 'Management', 'Docker', 'Socket.io', 'API', 'FastAPI', 'OpenCV', 'GitLab']"
+                  v-for="t in ['TypeScript', 'Vue.js', 'Node.js', 'SQL', 'JWT', 'Docker', 'GitLab', 'CI/CD']"
                   :key="t"
-                  class="px-2 py-1 bg-cyan-400/10 text-cyan-400 text-[10px] rounded font-mono border border-cyan-400/20">{{
+                  class="px-2.5 py-1 bg-cyan-400/10 text-cyan-400 text-xs rounded font-mono border border-cyan-400/20">{{
                   t }}</span>
               </div>
             </div>
           </div>
 
-          <!-- Job 2 -->
+          <!-- Job 2: Premier System Engineering Co., Ltd. -->
           <div class="relative flex flex-col md:flex-row md:items-start gap-6 md:gap-12">
-            <!-- Left / Right Info -->
             <div class="md:w-1/2 md:text-left">
-              <span class="text-cyan-400 font-mono font-medium text-sm md:text-base">18 พฤศจิกายน 2567 — 8 มีนาคม 2568</span>
-              <h3 class="text-xl md:text-2xl font-bold text-white mt-2">Programmer (นักศึกษาฝึกงาน)</h3>
-              <p class="text-slate-400 text-base md:text-lg">มหาวิทยาลัยหาดใหญ่</p>
+              <span class="text-cyan-400 font-mono font-medium text-sm md:text-base">พฤษภาคม 2568 — เมษายน 2569</span>
+              <h3 class="text-xl md:text-2xl font-bold text-white mt-2">Automation Engineer (Programmer)</h3>
+              <p class="text-slate-400 text-base md:text-lg">บริษัท พรีเมียร์ซิสเต็มเอ็นจิเนียริ่ง จำกัด</p>
             </div>
 
-            <!-- Card -->
             <div
               class="md:w-1/2 bg-slate-800/30 p-6 md:p-8 rounded-2xl border border-white/5 shadow-lg hover:shadow-cyan-500/20 transition-all hover:border-cyan-400/30">
-              <ul class="space-y-3 text-slate-300 text-sm md:text-base">
+              <ul class="space-y-3 md:space-y-4 text-slate-300 text-sm md:text-base">
                 <li class="flex gap-2 items-start">
                   <span class="text-cyan-400 mt-1">▸</span>
-                  <span>ออกแบบหน้าเว็บไซต์ลงทะเบียนเข้าร่วมงานมหาวิทยาลัย</span>
+                  <span>พัฒนาเว็บแดชบอร์ดแบบเรียลไทม์ที่รับข้อมูลเครื่องจักรผ่าน API และจัดการ Data Pipeline หลังบ้านให้ส่งข้อมูลสู่หน้าเว็บและขยายต่อในทีมได้สะดวก</span>
                 </li>
                 <li class="flex gap-2 items-start">
                   <span class="text-cyan-400 mt-1">▸</span>
-                  <span>ออกแบบฐานข้อมูลเพื่อใช้ในการสร้างระบบล็อคอินและจัดการเซสชั่นของผู้ใช้</span>
+                  <span>พัฒนาระบบแจ้งเตือนสถานะเครื่องจักรอัตโนมัติที่ปลอดภัยด้วย JWT/Token authentication พร้อมใช้งาน SQL, Docker และ Git ในการ Deploy</span>
                 </li>
                 <li class="flex gap-2 items-start">
                   <span class="text-cyan-400 mt-1">▸</span>
-                  <span>พัฒนาระบบล็อคอินที่เชื่อมต่อกับ Facebook เพื่อให้ผู้ใช้สามารถล็อกอินได้สะดวก</span>
-                </li>
-                <li class="flex gap-2 items-start">
-                  <span class="text-cyan-400 mt-1">▸</span>
-                  <span>ทำการวิเคราะห์ข้อมูลใน Excel และนำข้อมูลไปแสดงผลบน Looker Studio
-                    เพื่อการรายงานและวิเคราะห์ที่ชัดเจน</span>
-                </li>
-                <li class="flex gap-2 items-start">
-                  <span class="text-cyan-400 mt-1">▸</span>
-                  <span>ปรับปรุงการออกแบบเว็บไซต์ให้ตรงกับความต้องการของผู้ใช้</span>
+                  <span>พัฒนาระบบตรวจจับการเคลื่อนไหวของผลิตภัณฑ์ด้วย Python</span>
                 </li>
               </ul>
 
-              <!-- Skill Tags -->
-              <div class="mt-6 flex flex-wrap gap-2 md:justify-end">
-                <span v-for="t in ['PHP', 'SQL', 'Xampp', 'HTML', 'CSS']" :key="t"
-                  class="px-3 py-1 bg-slate-700/30 text-slate-400 text-xs rounded font-mono border border-slate-700">{{
+              <div class="mt-6 md:mt-8 flex flex-wrap gap-2">
+                <span
+                  v-for="t in ['TypeScript', 'JavaScript', 'Python', 'HTML', 'CSS', 'Bootstrap', 'Vue.js', 'Node.js', 'SQL', 'Docker', 'Socket.IO', 'REST API', 'FastAPI', 'OpenCV', 'GitLab']"
+                  :key="t"
+                  class="px-2.5 py-1 bg-cyan-400/10 text-cyan-400 text-xs rounded font-mono border border-cyan-400/20">{{
                   t }}</span>
               </div>
             </div>
           </div>
 
-          <!-- Job 3 -->
+          <!-- Job 3: Hatyai University (Intern) -->
           <div class="relative grid md:grid-cols-2 gap-6 md:gap-12 items-start">
-            <div class="md:w-1/1 md:text-left">
+            <div class="md:text-left">
+              <span class="text-cyan-400 font-mono font-medium text-sm md:text-base">พฤศจิกายน 2567 — มีนาคม 2568</span>
+              <h3 class="text-xl md:text-2xl font-bold text-white mt-2">Programmer (นักศึกษาฝึกงาน)</h3>
+              <p class="text-slate-400 text-base md:text-lg">มหาวิทยาลัยหาดใหญ่</p>
+            </div>
+            <div
+              class="bg-slate-800/30 p-6 md:p-8 rounded-2xl border border-white/5 shadow-lg hover:shadow-cyan-500/20 transition-all hover:border-cyan-400/30">
+              <ul class="space-y-3 text-slate-300 text-sm md:text-base">
+                <li class="flex gap-2 items-start">
+                  <span class="text-cyan-400 mt-1">▸</span>
+                  <span>ออกแบบเว็บไซต์ลงทะเบียนและฐานข้อมูลที่ปรับปรุง UX พร้อมระบบ Login/Session และ Facebook Login ผ่าน OAuth</span>
+                </li>
+                <li class="flex gap-2 items-start">
+                  <span class="text-cyan-400 mt-1">▸</span>
+                  <span>วิเคราะห์ข้อมูลด้วย Excel และสร้างแดชบอร์ด Looker Studio สำหรับรายงานผล ช่วยให้กระบวนการจัดการข้อมูลมีประสิทธิภาพมากขึ้น</span>
+                </li>
+              </ul>
+
+              <div class="mt-6 md:mt-8 flex flex-wrap gap-2">
+                <span v-for="t in ['PHP', 'SQL', 'XAMPP', 'HTML', 'CSS', 'OAuth', 'Looker Studio', 'Excel']" :key="t"
+                  class="px-2.5 py-1 bg-cyan-400/10 text-cyan-400 text-xs rounded font-mono border border-cyan-400/20">{{
+                  t }}</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Job 4: Express Data Company Limited (Intern) -->
+          <div class="relative flex flex-col md:flex-row md:items-start gap-6 md:gap-12">
+            <div class="md:w-1/2 md:text-left">
               <span class="text-cyan-400 font-mono font-medium text-sm md:text-base">1 เมษายน 2567 — 31 พฤษภาคม 2567</span>
               <h3 class="text-xl md:text-2xl font-bold text-white mt-2">Technical Support (นักศึกษาฝึกงาน)</h3>
               <p class="text-slate-400 text-base md:text-lg">บริษัท เอ็กซ์เพรส ดาต้า จำกัด</p>
             </div>
             <div
-              class="bg-slate-800/30 p-6 md:p-8 rounded-2xl border border-white/5 hover:border-slate-400/30 transition-all shadow-lg hover:shadow-slate-400/20">
+              class="md:w-1/2 bg-slate-800/30 p-6 md:p-8 rounded-2xl border border-white/5 hover:border-cyan-400/30 transition-all shadow-lg hover:shadow-cyan-500/20">
               <ul class="space-y-3 md:space-y-4 text-slate-300 text-sm md:text-base">
                 <li class="flex gap-2 items-start">
                   <span class="text-cyan-400 mt-1">▸</span>
-                  <span>ศึกษาและเรียนรู้เกี่ยวกับระบบเน็ตเวิร์กและเครือข่ายคอมพิวเตอร์ รวมถึงการคำนวณ IP Address</span>
+                  <span>ตั้งค่าระบบเครือข่ายคอมพิวเตอร์ รวมถึงการคำนวณ IP Address และการคอนฟิกเราท์เตอร์และสวิตช์ของ Cisco</span>
                 </li>
                 <li class="flex gap-2 items-start">
                   <span class="text-cyan-400 mt-1">▸</span>
-                  <span>ศึกษาเรียนรู้การคอนฟิกเราท์เตอร์และสวิตช์โดยใช้ Cisco</span>
-                </li>
-                <li class="flex gap-2 items-start">
-                  <span class="text-cyan-400 mt-1">▸</span>
-                  <span>เก็บบันทึก Log ของระบบกล้องวงจรปิดของลูกค้า ทั้งรีโมตและออนไซต์</span>
-                </li>
-                <li class="flex gap-2 items-start">
-                  <span class="text-cyan-400 mt-1">▸</span>
-                  <span>ทำการบริการหลังการขายและ PM (Preventive Maintenance) นอกสถานที่</span>
+                  <span>ดูแล Log ระบบกล้องวงจรปิด พร้อมให้บริการซัพพอร์ตหลังการขายและบำรุงรักษาเชิงป้องกัน (PM) ทั้งระยะไกลและหน้างานจริง</span>
                 </li>
               </ul>
               <div class="mt-6 md:mt-8 flex flex-wrap gap-2">
                 <span
-                  class="px-2 py-1 bg-slate-700/30 text-slate-400 text-[10px] rounded font-mono border border-slate-700 uppercase">Cisco</span>
+                  class="px-2.5 py-1 bg-cyan-400/10 text-cyan-400 text-xs rounded font-mono border border-cyan-400/20 uppercase">Cisco</span>
                 <span
-                  class="px-2 py-1 bg-slate-700/30 text-slate-400 text-[10px] rounded font-mono border border-slate-700 uppercase">PM
-                  Services</span>
+                  class="px-2.5 py-1 bg-cyan-400/10 text-cyan-400 text-xs rounded font-mono border border-cyan-400/20 uppercase">Networking</span>
+                <span
+                  class="px-2.5 py-1 bg-cyan-400/10 text-cyan-400 text-xs rounded font-mono border border-cyan-400/20 uppercase">PM Services</span>
               </div>
             </div>
           </div>
@@ -165,25 +165,25 @@
   </section>
 </template>
 
-<script setup>
-import { ref, onMounted, onUnmounted } from 'vue';
+<script setup lang="ts">
+import { ref, onMounted, onUnmounted } from 'vue'
 
-const scrollPercent = ref(0);
+const scrollPercent = ref(0)
 
 const handleScroll = () => {
-  const section = document.getElementById('experience');
-  if (!section) return;
+  const section = document.getElementById('experience')
+  if (!section) return
 
-  const rect = section.getBoundingClientRect();
-  const windowHeight = window.innerHeight;
-  const sectionHeight = section.offsetHeight;
+  const rect = section.getBoundingClientRect()
+  const windowHeight = window.innerHeight
+  const sectionHeight = section.offsetHeight
 
-  const start = rect.top - windowHeight / 2;
-  const current = -start;
-  const rawPercent = (current / sectionHeight) * 100;
-  scrollPercent.value = Math.min(Math.max(rawPercent, 0), 100);
-};
+  const start = rect.top - windowHeight / 2
+  const current = -start
+  const rawPercent = (current / sectionHeight) * 100
+  scrollPercent.value = Math.min(Math.max(rawPercent, 0), 100)
+}
 
-onMounted(() => window.addEventListener('scroll', handleScroll));
-onUnmounted(() => window.removeEventListener('scroll', handleScroll));
+onMounted(() => window.addEventListener('scroll', handleScroll, { passive: true }))
+onUnmounted(() => window.removeEventListener('scroll', handleScroll))
 </script>
